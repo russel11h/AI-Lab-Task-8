@@ -1,1 +1,0 @@
-for sol in solutions:
